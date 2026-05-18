@@ -1,0 +1,114 @@
+[200~grep "model name" /proc/cpuinfo | head -n1 > info_pc.txt
+sudo apt uptdate
+1234
+sudo apt update
+sudo apt install git -y
+git --version
+mkdir TP_AySO
+cd TP_AySO
+git init
+git init 
+touch README.md
+1s
+s
+1s
+ls
+git --version
+[200~cd
+cd
+mv TP_AySO TP_AySO_mal
+cd
+ssh-keygen
+ssh-keygen -t ed25519 -f "$HOME/.ssh/id_ed25519" -N ""~
+ssh-keygen -t ed25519 -f "$HOME/.ssh/id_ed25519" -N ""
+cat $HOME/.ssh/id_ed25519.pub
+ssh -T git@github.com
+cat $HOME/.ssh/id_ed25519.pub
+ssh -T git@github.com~
+ssh -T git@github.com
+cd
+mkdir -p repogit
+cd repogit
+git clone git@github.com:TU_USUARIO/TP_AySO.git
+cd TP_AySO
+ls
+cd ~/repogit
+git clone git@github.com:benjaCB/TP_AySO.git
+cd TP_AySO
+ls -l
+pwd
+git clone git@github.com:benjaCB/TP_AySO.git
+~/repogit/TP_AySO
+rm -rf TP_AySO
+ls -l
+cat /etc/passwd
+man grep
+grep UBUNTU /etc/passwd
+grep UBUNTU /etc/passwd\
+grep UBUNTU /etc/passwd
+grep ubuntu /etc/passwd
+cls
+grep -i Ubuntu /etc/passwd~
+grep -i ubuntu /etc/passwd | awk -F ':' '{print $2}' > datos_usuario.txt
+whoami
+echo "Usuario=$(whoami)" >> datos_usuario.txt
+cat datos_usuario.txt
+grep "$(whoami)" /etc/passwd | awk -F ':' '{print $2}' > datos_usuario.txt
+echo "Usuario=$(whoami)" >> datos_usuario.txt
+cat datos_usuario.txt
+git status
+git add .
+git status
+it status
+git add .
+git statu
+cd ~/repogit/TP_AySO
+pwd
+ls -l
+cat datos_usuario.txt
+git status
+git config --global user.email "benjamcaceres@gmail.com"
+git config --global user.name "Benjamin Caceres"
+git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+git status
+grep "model name" /proc/cpuinfo | head -n1 > info_pc.txt
+cat info_pc.txt
+git add .
+git commit -m "feat: Añadiendo información de CPU"
+git status
+man sort
+grep -v "nologin" /etc/passwd | head -n 10 | sort -t ':' -k 7 > lista_ordenada
+cat lista_ordenada
+git add .
+git commit -m "ADD: Listado de usuarios ordenada"
+git status
+cat << EOF >> README.md
+
+Alumno: Benjamin Caceres
+División: 115
+Turno: Tarde
+EOF
+
+cat README.md
+git add .
+git commit -m "docs: agregando datos del alumno al README"
+git status
+cat README.md
+git add .
+git commit -m "docs: agregando datos del alumno al README"
+git status
+mkdir -p ~/TP1/{arquitectura/{clase1,clase2,clase3,clase4,clase5},so/{clase1,clase2,clase3,clase4,clase5,clase6}}
+ls -R ~/TP1
+cat << 'EOF' > script_dir.sh
+#!/bin/bash
+mkdir -p ~/TP1/{arquitectura/{clase1,clase2,clase3,clase4,clase5},so/{clase1,clase2,clase3,clase4,clase5,clase6}}
+EOF
+
+chmod +x script_dir.sh
+ls -l script_dir.sh
+cat script_dir.sh
+git add .
+git commit -m "ADD: Añadiendo script"
+git status
+git push
+history -a
