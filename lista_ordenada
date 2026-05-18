@@ -1,0 +1,8 @@
+benja:x:1000:1000:benja:/home/benja:/bin/bash
+root:x:0:0:root:/root:/bin/bash
+dhcpcd:x:996:996:DHCP Client Daemon:/usr/lib/dhcpcd:/bin/false
+gdm:x:975:975:Gnome Display Manager:/var/lib/gdm3:/bin/false
+hplip:x:111:7:HPLIP system user:/run/hplip:/bin/false
+speech-dispatcher:x:105:29:Speech Dispatcher:/run/speech-dispatcher:/bin/false
+whoopsie:x:102:108::/nonexistent:/bin/false
+sync:x:4:65534:sync:/bin:/bin/sync
